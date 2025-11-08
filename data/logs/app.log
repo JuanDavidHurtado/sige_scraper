@@ -1,0 +1,40 @@
+2025-11-07 18:34:09.108 | INFO     | services.scraper_service:login:28 - Abriendo página de login...
+2025-11-07 18:34:19.789 | ERROR    | services.scraper_service:login:50 - Alerta detectada: Login Fallo, vuelva intentarlo.
+2025-11-07 18:36:13.112 | INFO     | services.scraper_service:login:28 - Abriendo página de login...
+2025-11-07 18:42:20.053 | INFO     | services.scraper_service:login:28 - Abriendo página de login...
+2025-11-07 18:42:44.933 | INFO     | services.scraper_service:login:58 - Login exitoso. URL actual: https://sige.mineduc.cl/Sige/General/FechaTrabajo
+2025-11-07 18:42:45.036 | INFO     | services.scraper_service:close_news_popup:79 - Modal cerrado.
+2025-11-07 18:42:52.063 | INFO     | services.scraper_service:navigate_to_datos_generales:104 - Alert detectado: ATENCION:
+Si cambia de área sin "Confirmar Información", Ud. perderá la información ingresada.
+¿Desea Continuar?
+2025-11-07 18:42:56.605 | INFO     | services.scraper_service:download_docentes_list:142 - Archivo descargado: lista_docentes_rbd_8001_anio_2025.csv
+2025-11-07 18:54:09.044 | INFO     | services.scraper_service:login:28 - Abriendo página de login...
+2025-11-07 18:54:31.002 | INFO     | services.scraper_service:login:58 - Login exitoso. URL actual: https://sige.mineduc.cl/Sige/General/FechaTrabajo
+2025-11-07 18:54:31.189 | INFO     | services.scraper_service:close_news_popup:79 - Modal cerrado.
+2025-11-07 18:54:34.654 | INFO     | services.scraper_service:navigate_to_datos_generales:104 - Alert detectado: ATENCION:
+Si cambia de área sin "Confirmar Información", Ud. perderá la información ingresada.
+¿Desea Continuar?
+2025-11-07 18:54:40.920 | INFO     | services.scraper_service:download_docentes_list:142 - Archivo descargado: lista_docentes_rbd_8001_anio_2025 (1).csv
+2025-11-07 18:55:28.150 | INFO     | services.scraper_service:login:28 - Abriendo página de login...
+2025-11-07 18:56:00.104 | INFO     | services.scraper_service:login:58 - Login exitoso. URL actual: https://sige.mineduc.cl/Sige/General/FechaTrabajo
+2025-11-07 18:56:00.278 | INFO     | services.scraper_service:close_news_popup:79 - Modal cerrado.
+2025-11-07 18:56:04.426 | INFO     | services.scraper_service:navigate_to_datos_generales:104 - Alert detectado: ATENCION:
+Si cambia de área sin "Confirmar Información", Ud. perderá la información ingresada.
+¿Desea Continuar?
+2025-11-07 18:56:10.366 | INFO     | services.scraper_service:download_docentes_list:142 - Archivo descargado: lista_docentes_rbd_8001_anio_2025 (2).csv
+2025-11-07 18:56:54.488 | INFO     | services.scraper_service:login:28 - Abriendo página de login...
+2025-11-07 18:57:37.622 | INFO     | services.scraper_service:login:58 - Login exitoso. URL actual: https://sige.mineduc.cl/Sige/General/FechaTrabajo
+2025-11-07 18:57:37.787 | INFO     | services.scraper_service:close_news_popup:79 - Modal cerrado.
+2025-11-07 18:57:52.512 | INFO     | services.scraper_service:navigate_to_datos_generales:104 - Alert detectado: ATENCION:
+Si cambia de área sin "Confirmar Información", Ud. perderá la información ingresada.
+¿Desea Continuar?
+2025-11-07 18:58:02.540 | INFO     | services.scraper_service:download_docentes_list:142 - Archivo descargado: Sin confirmar 916245.crdownload
+2025-11-07 18:59:57.635 | INFO     | services.scraper_service:login:28 - Abriendo página de login...
+2025-11-07 19:00:09.692 | ERROR    | services.scraper_service:login:50 - Alerta detectada: Login Fallo, vuelva intentarlo.
+2025-11-07 19:00:23.957 | INFO     | services.scraper_service:login:28 - Abriendo página de login...
+2025-11-07 19:00:36.191 | INFO     | services.scraper_service:login:58 - Login exitoso. URL actual: https://sige.mineduc.cl/Sige/General/FechaTrabajo
+2025-11-07 19:00:36.320 | INFO     | services.scraper_service:close_news_popup:79 - Modal cerrado.
+2025-11-07 19:00:39.887 | INFO     | services.scraper_service:navigate_to_datos_generales:104 - Alert detectado: ATENCION:
+Si cambia de área sin "Confirmar Información", Ud. perderá la información ingresada.
+¿Desea Continuar?
+2025-11-07 19:00:43.807 | INFO     | services.scraper_service:download_docentes_list:142 - Archivo descargado: lista_docentes_rbd_8001_anio_2025.csv
